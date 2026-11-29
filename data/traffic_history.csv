@@ -1,14 +1,37 @@
 Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total Clones,Unique Cloners
 2026-11-27,AI-Stock-Prediction-Web-App,Public,0,0,0,1,1
 2026-11-27,AeroGuard-Urban-AQI-Assistant,Public,65,1,0,166,50
+2026-11-27,CreditPulse-AI,Public,0,0,0,1,1
+2026-11-27,ai-portfolio-engine-,Public,0,0,0,2,2
+2026-11-27,ai-vector-search-engine,Public,0,0,0,1,1
 2026-11-27,banking-risk-predictive-analytics,Public,0,0,0,2,1
+2026-11-27,bio-twin-mitt-core,Public,0,0,0,5,2
+2026-11-27,carebridge-indres-nri-platform,Public,0,0,0,1,1
 2026-11-27,credit-underwriting-engine,Public,1,1,0,0,0
+2026-11-27,dharini-brain-viewer,Public,0,0,0,2,1
+2026-11-27,enterprise-intelligence-data-agent,Public,0,0,0,3,3
+2026-11-27,financial-crime-ai-pipeline,Public,0,0,0,2,1
+2026-11-27,forensic-aml-risk-pipeline,Public,0,0,0,1,1
+2026-11-27,four-clocks-app,Public,0,0,0,2,1
+2026-11-27,gigo-xero,Private,0,0,0,2,1
+2026-11-27,github-repo-rater,Public,1,1,0,0,0
+2026-11-27,global-exchanges-tracker,Public,0,0,0,1,1
 2026-11-27,handwriting-to-ttf,Public,0,0,0,1,1
 2026-11-27,india-demographics-ml-dashboard,Public,0,0,0,2,1
+2026-11-27,msme-financial-health-passport,Public,0,0,0,1,1
+2026-11-27,my-grant-prototype,Public,0,0,0,1,1
+2026-11-27,my-job-scout-agent,Public,1,1,0,1,1
+2026-11-27,nasa-capillary-cup-sim,Public,0,0,0,1,1
 2026-11-27,nifty500-tracker,Public,4,1,0,5,2
 2026-11-27,peoples-priorities-dashboard,Public,0,0,0,1,1
+2026-11-27,risk-copilot-agent,Public,0,0,0,1,1
+2026-11-27,risk-gemma4-agent,Public,0,0,0,1,1
+2026-11-27,srinivasta.github.io,Public,0,0,0,1,1
+2026-11-27,stock_analysis,Public,0,0,0,1,1
 2026-11-27,tug-of-war-maths,Public,90,1,0,109,38
+2026-11-27,vcs-metrics-hub,Public,0,0,0,3,1
 2026-11-27,vizagai-gateway,Public,0,0,0,1,1
+2026-11-27,voice_clone_presentation,Public,10,1,0,15,10
 2026-11-26,AeroGuard-Urban-AQI-Assistant,Public,169,1,0,192,69
 2026-11-26,CreditPulse-AI,Public,0,0,0,7,5
 2026-11-26,Enterprise-ETL-Simulator,Public,0,0,0,2,1
@@ -68,7 +91,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-26,srinivasta,Public,0,0,0,5,5
 2026-11-26,superconductor-analyzer,Public,0,0,0,1,1
 2026-11-26,uat-tester-app,Public,0,0,0,1,1
-2026-11-26,vcs-metrics-hub,Private,24,1,0,5,2
+2026-11-26,vcs-metrics-hub,Public,24,1,0,5,2
 2026-11-26,vizag-smart-health-app,Public,0,0,0,1,1
 2026-11-26,voice_clone_presentation,Public,0,0,0,1,1
 2026-11-25,AI-Portfolio-Hub,Public,0,0,0,1,1
@@ -161,7 +184,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-25,superconductor-analyzer,Public,0,0,0,1,1
 2026-11-25,temperature-forecasting-app,Public,0,0,0,3,2
 2026-11-25,uat-tester-app,Public,0,0,0,3,3
-2026-11-25,vcs-metrics-hub,Private,0,0,0,1,1
+2026-11-25,vcs-metrics-hub,Public,0,0,0,1,1
 2026-11-25,vizag-smart-health-app,Public,0,0,0,1,1
 2026-11-25,vizagai-gateway,Public,0,0,0,1,1
 2026-11-25,voice_clone_presentation,Public,0,0,0,3,1
@@ -194,7 +217,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-24,risk-copilot-agent,Public,0,0,0,1,1
 2026-11-24,risk-fraud-copilot-workspace,Public,0,0,0,1,1
 2026-11-24,srinivasta,Public,0,0,0,2,2
-2026-11-24,vcs-metrics-hub,Private,0,0,0,1,1
+2026-11-24,vcs-metrics-hub,Public,0,0,0,1,1
 2026-11-24,world-x-predictor,Public,0,0,0,6,4
 2026-11-23,BookMyFlightAI,Public,1,1,0,0,0
 2026-11-23,CreditPulse-AI,Public,0,0,0,2,1
@@ -229,7 +252,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-23,risk-copilot-agent,Public,0,0,0,2,2
 2026-11-23,risk-gemma4-agent,Public,0,0,0,2,2
 2026-11-23,srinivasta,Public,0,0,0,3,2
-2026-11-23,vcs-metrics-hub,Private,8,1,0,3,2
+2026-11-23,vcs-metrics-hub,Public,8,1,0,3,2
 2026-11-23,world-x-predictor,Public,0,0,0,4,3
 2026-11-22,AI-Stock-Prediction-Web-App,Public,0,0,0,1,1
 2026-11-22,CapitalVantage,Public,0,0,0,1,1
@@ -258,7 +281,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-22,risk-gemma4-agent,Public,0,0,0,5,5
 2026-11-22,srinivasta,Public,0,0,0,2,2
 2026-11-22,stock_analysis,Public,0,0,0,1,1
-2026-11-22,vcs-metrics-hub,Private,4,1,0,9,6
+2026-11-22,vcs-metrics-hub,Public,4,1,0,9,6
 2026-11-22,voice_clone_presentation,Public,1,1,0,1,1
 2026-11-22,world-x-predictor,Public,0,0,0,2,2
 2026-11-21,AI-Stock-Prediction-Web-App,Public,0,0,0,1,1
@@ -305,7 +328,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-21,superconductor-analyzer,Public,1,1,0,0,0
 2026-11-21,temperature-forecasting-app,Public,1,1,0,0,0
 2026-11-21,uat-tester-app,Public,1,1,0,0,0
-2026-11-21,vcs-metrics-hub,Private,0,0,0,4,3
+2026-11-21,vcs-metrics-hub,Public,0,0,0,4,3
 2026-11-21,voice_clone_presentation,Public,0,0,0,1,1
 2026-11-20,AI-Portfolio-Hub,Public,0,0,0,3,2
 2026-11-20,CapitalVantage,Public,0,0,0,2,1
@@ -366,7 +389,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-20,superconductor-analyzer,Public,0,0,0,1,1
 2026-11-20,temperature-forecasting-app,Public,0,0,0,1,1
 2026-11-20,uat-tester-app,Public,0,0,0,1,1
-2026-11-20,vcs-metrics-hub,Private,3,1,0,3,2
+2026-11-20,vcs-metrics-hub,Public,3,1,0,3,2
 2026-11-20,vizag-smart-health-app,Public,0,0,0,1,1
 2026-11-20,vizagai-gateway,Public,0,0,0,1,1
 2026-11-19,AI_RECRUITER,Public,0,0,0,1,1
@@ -420,7 +443,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-19,stock-analysis-combo,Public,0,0,0,1,1
 2026-11-19,streamlit-portfolio-analytics,Public,0,0,0,1,1
 2026-11-19,universal-financial-pipeline,Public,1,1,0,2,1
-2026-11-19,vcs-metrics-hub,Private,0,0,0,25,16
+2026-11-19,vcs-metrics-hub,Public,0,0,0,25,16
 2026-11-19,vizag-smart-health-app,Public,0,0,0,3,2
 2026-11-19,voice_clone_presentation,Public,0,0,0,3,2
 2026-11-19,world-x-predictor,Public,0,0,0,1,1
@@ -546,7 +569,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-18,temperature-forecasting-app,Public,0,0,0,1,1
 2026-11-18,uat-tester-app,Public,0,0,0,2,2
 2026-11-18,universal-financial-pipeline,Public,0,0,0,2,2
-2026-11-18,vcs-metrics-hub,Private,5,1,0,5,5
+2026-11-18,vcs-metrics-hub,Public,5,1,0,5,5
 2026-11-18,vizag-smart-health-app,Public,0,0,0,1,1
 2026-11-18,vizagai-gateway,Public,0,0,0,1,1
 2026-11-18,voice_clone_presentation,Public,1,1,0,81,40
@@ -604,7 +627,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-17,stock-analysis-combo,Public,0,0,0,1,1
 2026-11-17,stock_analysis,Public,0,0,0,1,1
 2026-11-17,superconductor-analyzer,Public,0,0,0,1,1
-2026-11-17,vcs-metrics-hub,Private,5,1,0,5,3
+2026-11-17,vcs-metrics-hub,Public,5,1,0,5,3
 2026-11-17,vizag-smart-health-app,Public,0,0,0,1,1
 2026-11-17,voice_clone_presentation,Public,7,3,2,69,35
 2026-11-16,AI_RECRUITER,Public,0,0,0,1,1
@@ -647,7 +670,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-16,streamlit-portfolio-analytics,Public,0,0,0,1,1
 2026-11-16,temperature-forecasting-app,Public,0,0,0,1,1
 2026-11-16,universal-financial-pipeline,Public,1,1,0,0,0
-2026-11-16,vcs-metrics-hub,Private,0,0,0,83,48
+2026-11-16,vcs-metrics-hub,Public,0,0,0,83,48
 2026-11-16,voice_clone_presentation,Public,192,1,0,178,77
 2026-11-16,world-x-predictor,Public,0,0,0,23,13
 2026-11-15,AI-Stock-Prediction-Web-App,Public,0,0,0,3,3
@@ -702,7 +725,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-15,streamlit-tracker-core,Public,0,0,0,1,1
 2026-11-15,superconductor-analyzer,Public,1,1,0,0,0
 2026-11-15,universal-financial-pipeline,Public,1,1,0,2,2
-2026-11-15,vcs-metrics-hub,Private,68,1,0,162,75
+2026-11-15,vcs-metrics-hub,Public,68,1,0,162,75
 2026-11-15,vizag-smart-health-app,Public,0,0,0,2,2
 2026-11-15,world-x-predictor,Public,29,1,0,36,18
 2026-11-14,CreditPulse-AI,Public,0,0,0,3,2
@@ -749,7 +772,7 @@ Date,Repository,Visibility,Total Views,Unique Visitors,Est. Other Visitors,Total
 2026-11-14,stock_analysis,Public,3,2,1,0,0
 2026-11-14,streamlit-tracker-core,Public,0,0,0,1,1
 2026-11-14,superconductor-analyzer,Public,0,0,0,3,2
-2026-11-14,vcs-metrics-hub,Private,58,1,0,44,24
+2026-11-14,vcs-metrics-hub,Public,58,1,0,44,24
 2026-11-14,world-x-predictor,Public,1,1,0,6,5
 2026-11-13,AI_RECRUITER,Public,0,0,0,2,1
 2026-11-13,BookMyFlightAI,Public,0,0,0,2,1
