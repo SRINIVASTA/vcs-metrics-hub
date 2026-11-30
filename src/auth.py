@@ -4,7 +4,10 @@ import streamlit as st
 
 def verify_firebase_login(email, password):
     api_key = st.secrets["FIREBASE_API_KEY"].strip()
-    url = f"https://googleapis.com{api_key}"
+    host = "://googleapis.com"
+    endpoint = "/v1/accounts:signInWithPassword"
+    url = f"https://{host}{endpoint}?key={api_key}"
+
     payload = {
         "email": email.strip(),
         "password": password,
