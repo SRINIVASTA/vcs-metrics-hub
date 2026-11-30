@@ -3,14 +3,14 @@ import streamlit as st
 
 
 def verify_firebase_login(email, password):
-    api_key = st.secrets["FIREBASE_API_KEY"]
+    api_key = st.secrets["FIREBASE_API_KEY"].strip()
     url = f"https://googleapis.com{api_key}"
     payload = {
-        "email": email,
+        "email": email.strip(),
         "password": password,
         "returnSecureToken": True,
     }
-    response = requests.post(url, json=payload)
+    response = requests.post(url, json=payload, timeout=10)
     return response.json()
 
 
@@ -36,7 +36,7 @@ def require_login():
         result = verify_firebase_login(email, password)
         if "idToken" in result:
             user_email = result.get("email", "").lower()
-            allowed_email = st.secrets["ALLOWED_CLIENT_EMAIL"].lower()
+            allowed_email = st.secrets["ALLOWED_CLIENT_EMAIL"].strip().lower()
 
             if user_email == allowed_email:
                 st.session_state.authenticated_user = user_email
