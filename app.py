@@ -1,3 +1,13 @@
+from auth import require_login
+import streamlit as st
+
+st.set_page_config(page_title="VCS Metrics Hub", layout="wide")
+
+# Lock the entire dashboard behind Firebase login
+require_login()
+
+# --- Your existing dashboard code goes below this line ---
+
 import streamlit as st
 import pandas as pd
 from src.config import CACHE_TTL_SECONDS
