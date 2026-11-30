@@ -1,3 +1,4 @@
+from src.auth import require_login
 from auth import require_login
 import streamlit as st
 
