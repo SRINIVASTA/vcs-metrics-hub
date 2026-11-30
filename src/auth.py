@@ -2,14 +2,31 @@ import requests
 import streamlit as st
 
 
-def apply_clean_ui():
-    """Hides default Streamlit internal header and footer elements."""
-    st.markdown(
+def apply_clean_ui(is_login_screen=False):
+    """Hides default Streamlit header/footer and centers the login box with equal 4-side spacing."""
+    login_spacing_css = ""
+    if is_login_screen:
+        login_spacing_css = """
+            .block-container {
+                max-width: 440px !important;
+                padding: 3rem 2rem !important;
+                margin: auto !important;
+            }
+            [data-testid="stAppViewContainer"] > .main {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                min-height: 100vh;
+            }
         """
+
+    st.markdown(
+        f"""
         <style>
-            [data-testid="stToolbar"] {visibility: hidden; display: none;}
-            header[data-testid="stHeader"] {visibility: hidden; display: none;}
-            footer {visibility: hidden; display: none;}
+            [data-testid="stToolbar"] {{visibility: hidden; display: none;}}
+            header[data-testid="stHeader"] {{visibility: hidden; display: none;}}
+            footer {{visibility: hidden; display: none;}}
+            {login_spacing_css}
         </style>
         """,
         unsafe_allow_html=True,
@@ -58,8 +75,10 @@ def require_login(app_title="Client Dashboard", app_icon="📊"):
     if "authenticated_user" not in st.session_state:
         st.session_state.authenticated_user = None
 
+    is_logged_in = bool(st.session_state.authenticated_user)
+
     # Show generic lock tab before login; show real project title/icon after login
-    if not st.session_state.authenticated_user:
+    if not is_logged_in:
         st.set_page_config(
             page_title="Client Portal Login",
             page_icon="🔒",
@@ -74,23 +93,24 @@ def require_login(app_title="Client Dashboard", app_icon="📊"):
             menu_items=None,
         )
 
-    apply_clean_ui()
+    apply_clean_ui(is_login_screen=not is_logged_in)
 
     # Show logout button in sidebar once logged in
-    if st.session_state.authenticated_user:
+    if is_logged_in:
         if st.sidebar.button("Logout"):
             st.session_state.authenticated_user = None
             st.rerun()
         return
 
-    # Display centered login title and form
+    # Display centered login title and balanced form
     st.markdown(
-        "<h1 style='text-align: center;'>Client Portal Login</h1>",
+        "<h2 style='text-align: center; margin-bottom: 1.5rem;'>Client Portal Login</h2>",
         unsafe_allow_html=True,
     )
     with st.form("login_form"):
         email = st.text_input("Email")
         password = st.text_input("Password", type="password")
+        st.markdown("<div style='height: 0.5rem;'></div>", unsafe_allow_html=True)
         col1, col2 = st.columns(2)
         with col1:
             submit = st.form_submit_button("Login", use_container_width=True)
