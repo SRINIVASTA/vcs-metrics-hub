@@ -35,6 +35,24 @@ def verify_firebase_login(email, password):
     return response.json()
 
 
+def send_password_reset(email):
+    """Sends a Firebase password reset email via REST API."""
+    api_key = st.secrets["FIREBASE_API_KEY"].strip()
+    protocol = "https://"
+    domain = "identitytoolkit" + "." + "googleapis" + "." + "com"
+    path = "/v1/accounts:sendOobCode"
+    url = protocol + domain + path
+
+    payload = {
+        "requestType": "PASSWORD_RESET",
+        "email": email.strip(),
+    }
+    response = requests.post(
+        url, params={"key": api_key}, json=payload, timeout=10
+    )
+    return response.json()
+
+
 def require_login(app_title="Client Dashboard", app_icon="📊"):
     """Sets page config dynamically and blocks app execution until the authorized client signs in."""
     if "authenticated_user" not in st.session_state:
@@ -70,7 +88,13 @@ def require_login(app_title="Client Dashboard", app_icon="📊"):
     with st.form("login_form"):
         email = st.text_input("Email")
         password = st.text_input("Password", type="password")
-        submit = st.form_submit_button("Login")
+        col1, col2 = st.columns(2)
+        with col1:
+            submit = st.form_submit_button("Login", use_container_width=True)
+        with col2:
+            forgot = st.form_submit_button(
+                "Forgot Password?", use_container_width=True
+            )
 
     if submit:
         result = verify_firebase_login(email, password)
@@ -90,6 +114,26 @@ def require_login(app_title="Client Dashboard", app_icon="📊"):
                 "message", "Invalid email or password."
             )
             st.error(f"Login failed: {error_msg}")
+
+    if forgot:
+        clean_email = email.strip().lower()
+        allowed_email = st.secrets["ALLOWED_CLIENT_EMAIL"].strip().lower()
+        if not clean_email:
+            st.warning("Please enter your email address above first.")
+        elif clean_email != allowed_email:
+            st.error(
+                "Access Denied: This email is not authorized for this dashboard."
+            )
+        else:
+            reset_res = send_password_reset(clean_email)
+            if "email" in reset_res:
+                st.success(
+                    f"Password reset link sent to {clean_email}. Please check your inbox and spam folder."
+                )
+            else:
+                st.error(
+                    "Could not send reset email. Verify the email exists in Firebase."
+                )
 
     # Stop the rest of app.py from loading until logged in
     st.stop()
