@@ -4,16 +4,19 @@ import streamlit as st
 
 def verify_firebase_login(email, password):
     api_key = st.secrets["FIREBASE_API_KEY"].strip()
-    host = "://googleapis.com"
-    endpoint = "/v1/accounts:signInWithPassword"
-    url = f"https://{host}{endpoint}?key={api_key}"
+    protocol = "https://"
+    domain = "identitytoolkit" + "." + "googleapis" + "." + "com"
+    path = "/v1/accounts:signInWithPassword"
+    url = protocol + domain + path
 
     payload = {
         "email": email.strip(),
         "password": password,
         "returnSecureToken": True,
     }
-    response = requests.post(url, json=payload, timeout=10)
+    response = requests.post(
+        url, params={"key": api_key}, json=payload, timeout=10
+    )
     return response.json()
 
 
@@ -49,7 +52,10 @@ def require_login():
                     "Access Denied: Your account is not authorized for this dashboard."
                 )
         else:
-            st.error("Invalid email or password.")
+            error_msg = result.get("error", {}).get(
+                "message", "Invalid email or password."
+            )
+            st.error(f"Login failed: {error_msg}")
 
     # Stop the rest of app.py from loading until logged in
     st.stop()
