@@ -1,24 +1,14 @@
-from src.auth import require_login
-from auth import require_login
-import streamlit as st
-
-st.set_page_config(page_title="VCS Metrics Hub", layout="wide")
-
-# Lock the entire dashboard behind Firebase login
-require_login()
-
-# --- Your existing dashboard code goes below this line ---
-
-import streamlit as st
 import pandas as pd
+from src.analytics import build_telemetry_dataframe, save_and_merge_history
+from src.auth import require_login
 from src.config import CACHE_TTL_SECONDS
 from src.github_client import GitHubTelemetryClient
-from src.analytics import build_telemetry_dataframe, save_and_merge_history
 from src.ui_components import (
     render_kpi_header,
-    render_traffic_charts,
     render_styled_audit_table,
+    render_traffic_charts,
 )
+import streamlit as st
 
 st.set_page_config(
     page_title="GitHub Portfolio Analytics",
@@ -26,6 +16,10 @@ st.set_page_config(
     layout="wide",
 )
 
+# Lock the entire dashboard behind Firebase login
+require_login()
+
+# --- Keep the rest of your existing dashboard code below this line ---
 
 @st.cache_data(ttl=CACHE_TTL_SECONDS, show_spinner="Syncing repository telemetry...")
 def load_telemetry(token: str):
