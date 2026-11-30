@@ -1,19 +1,6 @@
 import requests
 import streamlit as st
 
-def apply_clean_ui():
-    """Hides default Streamlit internal header and footer elements."""
-    st.markdown(
-        """
-        <style>
-            [data-testid="stToolbar"] {visibility: hidden; display: none;}
-            header[data-testid="stHeader"] {visibility: hidden; display: none;}
-            footer {visibility: hidden; display: none;}
-        </style>
-        """,
-        unsafe_allow_html=True,
-    )
-
 def verify_firebase_login(email, password):
     api_key = st.secrets["FIREBASE_API_KEY"].strip()
     protocol = "https://"
