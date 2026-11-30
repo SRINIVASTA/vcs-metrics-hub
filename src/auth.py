@@ -1,7 +1,23 @@
 import requests
 import streamlit as st
 
+
+def apply_clean_ui():
+    """Hides default Streamlit internal header and footer elements."""
+    st.markdown(
+        """
+        <style>
+            [data-testid="stToolbar"] {visibility: hidden; display: none;}
+            header[data-testid="stHeader"] {visibility: hidden; display: none;}
+            footer {visibility: hidden; display: none;}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
 def verify_firebase_login(email, password):
+    """Authenticates email and password against Firebase Auth REST API."""
     api_key = st.secrets["FIREBASE_API_KEY"].strip()
     protocol = "https://"
     domain = "identitytoolkit" + "." + "googleapis" + "." + "com"
@@ -20,10 +36,13 @@ def verify_firebase_login(email, password):
 
 
 def require_login():
+    """Blocks app execution until the authorized client signs in."""
+    apply_clean_ui()
+
     if "authenticated_user" not in st.session_state:
         st.session_state.authenticated_user = None
 
-    # Show logout button in sidebar if already logged in
+    # Show logout button in sidebar once logged in
     if st.session_state.authenticated_user:
         if st.sidebar.button("Logout"):
             st.session_state.authenticated_user = None
