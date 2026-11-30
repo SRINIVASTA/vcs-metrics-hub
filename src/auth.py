@@ -35,12 +35,28 @@ def verify_firebase_login(email, password):
     return response.json()
 
 
-def require_login():
-    """Blocks app execution until the authorized client signs in."""
-    apply_clean_ui()
-
+def require_login(app_title="Client Dashboard", app_icon="📊"):
+    """Sets page config dynamically and blocks app execution until the authorized client signs in."""
     if "authenticated_user" not in st.session_state:
         st.session_state.authenticated_user = None
+
+    # Show generic lock tab before login; show real project title/icon after login
+    if not st.session_state.authenticated_user:
+        st.set_page_config(
+            page_title="Client Portal Login",
+            page_icon="🔒",
+            layout="centered",
+            menu_items=None,
+        )
+    else:
+        st.set_page_config(
+            page_title=app_title,
+            page_icon=app_icon,
+            layout="wide",
+            menu_items=None,
+        )
+
+    apply_clean_ui()
 
     # Show logout button in sidebar once logged in
     if st.session_state.authenticated_user:
