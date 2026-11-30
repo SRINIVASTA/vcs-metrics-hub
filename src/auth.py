@@ -83,8 +83,11 @@ def require_login(app_title="Client Dashboard", app_icon="📊"):
             st.rerun()
         return
 
-    # Display login screen
-    st.title("Client Portal Login")
+    # Display centered login title and form
+    st.markdown(
+        "<h1 style='text-align: center;'>Client Portal Login</h1>",
+        unsafe_allow_html=True,
+    )
     with st.form("login_form"):
         email = st.text_input("Email")
         password = st.text_input("Password", type="password")
