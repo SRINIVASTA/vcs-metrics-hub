@@ -131,10 +131,9 @@ This project is intended for personal repository analytics, portfolio monitoring
 
 If you clone, test, or build upon this repository, please consider giving it a **Star (⭐)** on GitHub—it helps others discover the project and supports continued development.
 
-* **Found a bug or have an idea?** Open an [Issue](https://github.com).
-* **Want to improve the code?** Feel free to **Fork** this repository and submit a Pull Request.
-Use code with caution.
-Would you like me to paste the entire complete README.md from top to bottom with everything already in the exact right order so you can copy-paste the whole file at once?
+- **Found a bug or have an idea?** Open an [Issue](https://github.com).
+- **Want to improve the code?** Feel free to **Fork** this repository and submit a Pull Request.
+- **Lead Architect & Developer:** T A Srinivas ([@SRINIVASTA](https://github.com))
 
 * **Lead Architect & Developer:** [Srinivasta](https://github.com/SRINIVASTA)
 
@@ -145,3 +144,5 @@ Would you like me to paste the entire complete README.md from top to bottom with
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tasrinivass@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/srinivasta)
 [![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=website&logoColor=white)](https://srinivasta.github.io)
+
+💡 *Engineered with automated telemetry pipelines to bridge the gap between ephemeral GitHub API metrics and persistent portfolio analytics.*
